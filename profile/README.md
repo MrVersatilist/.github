@@ -62,8 +62,8 @@ Whether you are a developer, creator, researcher, or simply someone curious abou
 
 ### 🔗 Connect with us
 
-- 💬 Telegram — Coming soon
-- 📸 Instagram — Coming soon
+- 💬 Telegram — [@MrVersatilist](https://t.me/MrVersatilist)
+- 📸 Instagram — [@MrVersatilist](https://instagram.com/mrversatilist)
 - 🌐 Website — Coming soon
 
 ---
